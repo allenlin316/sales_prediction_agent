@@ -1,0 +1,44 @@
+[
+  {
+    "model": "ridge",
+    "metrics": {
+      "model": "ridge",
+      "mean_val_mape": 3.40371627713442,
+      "std_val_mape": 0.2915742049604762,
+      "mean_train_mape": 3.102759655199735,
+      "mean_val_mae": 162.04246425588923,
+      "mean_val_rmse": 203.91021278568738,
+      "mean_val_r2": 0.9604917697911324
+    },
+    "metadata": {},
+    "timestamp": "2025-11-23T23:19:45.116689"
+  },
+  {
+    "model": "linear",
+    "metrics": {
+      "model": "linear",
+      "mean_val_mape": 3.4044524702776804,
+      "std_val_mape": 0.29341789991155376,
+      "mean_train_mape": 3.1008502832695557,
+      "mean_val_mae": 162.1195188987504,
+      "mean_val_rmse": 203.94640379436868,
+      "mean_val_r2": 0.960477299284072
+    },
+    "metadata": {},
+    "timestamp": "2025-11-23T23:19:45.116881"
+  },
+  {
+    "model": "tree",
+    "metrics": {
+      "model": "tree",
+      "mean_val_mape": 4.096818775228546,
+      "std_val_mape": 0.3045762696210938,
+      "mean_train_mape": 3.026142295539368,
+      "mean_val_mae": 195.2817502971134,
+      "mean_val_rmse": 256.04132930222136,
+      "mean_val_r2": 0.9369964930635101
+    },
+    "metadata": {},
+    "timestamp": "2025-11-23T23:19:45.116995"
+  }
+]

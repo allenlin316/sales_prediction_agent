@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(python test_installation.py:*)",
-      "WebFetch(domain:github.com)"
+      "WebFetch(domain:github.com)",
+      "Bash(claude-flow --help:*)",
+      "Bash(mkdir:*)"
     ],
     "deny": [],
     "ask": []
